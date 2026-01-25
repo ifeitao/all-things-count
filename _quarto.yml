@@ -1,0 +1,77 @@
+project:
+  type: book
+  output-dir: _output
+
+jupyter: python3
+
+book:
+  title: "万物皆有数"
+  subtitle: "程序员爸爸的亲子逻辑手稿"
+  author: "易飞滔"
+  date: "2026"
+  language: zh
+  
+  chapters:
+    - index.qmd
+    - preface.qmd
+    - part: "正文"
+      chapters:
+        - chapters/01-world-cup/index.qmd
+        - chapters/02-movie-rating/index.qmd
+        - chapters/03-pi/index.qmd
+        - chapters/04-cicada/index.qmd
+        - chapters/05-queue/index.qmd
+        - chapters/06-locks-keys/index.qmd
+        - chapters/07-discount/index.qmd
+        - chapters/08-apple-bomb/index.qmd
+        - chapters/09-stock/index.qmd
+        - chapters/10-multiplication-table/index.qmd
+        - chapters/11-gashapon/index.qmd
+        - chapters/12-frog-stairs/index.qmd
+        - chapters/13-zero-score/index.qmd
+        - chapters/14-pizza/index.qmd
+        - chapters/15-alien-math/index.qmd
+        - chapters/16-chopsticks/index.qmd
+        - chapters/17-trees-bricks/index.qmd
+        - chapters/18-bread-calories/index.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-tools: true
+    
+  epub:
+    toc: true
+    number-sections: true
+    
+  pdf:
+    toc: true
+    number-sections: true
+    documentclass: book
+    papersize: a4
+    pdf-engine: xelatex
+    keep-tex: true
+    geometry:
+      - margin=2.5cm
+    mainfont: "LXGW WenKai"
+    sansfont: "Heiti SC"
+    monofont: "Sarasa Mono SC"
+    CJKmainfont: "LXGW WenKai"
+    CJKsansfont: "Heiti SC"
+    CJKmonofont: "Sarasa Mono SC"
+
+execute:
+  echo: false
+  warning: false
+
+filters:
+  - scripts/excalidraw.lua
+
+# 草稿箱目录不参与构建
+render:
+  - "*.qmd"
+  - "chapters/*/index.qmd"

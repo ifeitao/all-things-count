@@ -1,0 +1,27 @@
+{
+  "name": "parent-loop",
+  "version": "1.0.0",
+  "description": "万物皆有数：程序员爸爸的亲子逻辑手稿",
+  "scripts": {
+    "export:png": "node scripts/export-png.js",
+    "ensure-fonts": "node scripts/ensure-fonts.js",
+    "build": "npm run ensure-fonts && npm run export:png && quarto render",
+    "build:html": "npm run ensure-fonts && quarto render --to html",
+    "build:epub": "npm run ensure-fonts && quarto render --to epub",
+    "build:pdf": "npm run ensure-fonts && quarto render --to typst-pdf",
+    "preview": "npm run ensure-fonts && quarto preview",
+    "dev": "node scripts/dev.js",
+    "watch": "node scripts/watch-excalidraw.js"
+  },
+  "dependencies": {
+    "@excalidraw/utils": "^0.1.2",
+    "excalidraw-brute-export-cli": "^0.4.0",
+    "puppeteer": "^24.35.0"
+  },
+  "author": "易飞滔",
+  "license": "CC-BY-4.0",
+  "devDependencies": {
+    "chokidar": "^3.6.0",
+    "p-queue": "^7.4.1"
+  }
+}

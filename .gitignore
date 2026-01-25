@@ -1,0 +1,199 @@
+# ========================================
+# 基础忽略规则
+# ========================================
+
+# ----------------------------------------
+# Node.js / JavaScript
+# ----------------------------------------
+# 依赖目录（通常不需要提交）
+node_modules/
+
+# npm / Yarn 锁文件（建议保留，不是临时文件）
+# package-lock.json
+# yarn.lock
+
+# ----------------------------------------
+# Python
+# ----------------------------------------
+# Python 字节码
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 分发 / 打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ----------------------------------------
+# Quarto 特定文件
+# ----------------------------------------
+# 构建输出（已在 .gitignore 中）
+built_assets/
+
+# Quarto 缓存和临时文件
+.quarto/
+**/*.quarto_ipynb
+
+# 渲染的文档和构建产物
+_output/
+site_libs/
+*.html
+*.pdf
+*.epub
+*.docx
+*.pptx
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+
+# ----------------------------------------
+# 编辑器和 IDE
+# ----------------------------------------
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ / WebStorm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+.claude/
+
+
+# ----------------------------------------
+# 操作系统文件
+# ----------------------------------------
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ----------------------------------------
+# 日志和数据库
+# ----------------------------------------
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# ----------------------------------------
+# 临时文件和缓存
+# ----------------------------------------
+# 通用临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+*.orig
+
+# 缓存目录
+.cache/
+.temp/
+.tmp/
+
+# ----------------------------------------
+# 字体文件
+# ----------------------------------------
+# 字体文件通过 ensure-fonts 脚本自动下载，不提交到版本控制
+fonts/*.woff2
+fonts/*.ttf
+fonts/*.otf
+fonts/*.woff
+fonts/*.ttc
+
+# ----------------------------------------
+# 测试和覆盖率
+# ----------------------------------------
+coverage/
+*.lcov
+.nyc_output/
+
+# ----------------------------------------
+# 环境变量
+# ----------------------------------------
+.env
+.env.local
+.env.*.local
+
+# ----------------------------------------
+# 项目特定
+# ----------------------------------------
+# 临时文件
+_tmp/
+
+# Quarto 自动生成的文件
+.luarc.json
+
+# Typst 相关（如果使用）
+_typst/cache/
+
+# 编译文件
+*.o
+*.so
+*.dylib
+*.dll
+
+# ========================================
+# 强制忽略（即使在其他地方被显式跟踪）
+# ========================================
+
+/.quarto/

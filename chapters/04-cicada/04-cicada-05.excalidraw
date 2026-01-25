@@ -1,0 +1,52 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "RbG4SE6x",
+      "type": "text",
+      "x": -186.140625,
+      "y": 286.89208984375,
+      "width": 146.17994689941406,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1845304435,
+      "version": 80,
+      "versionNonce": 1485574904,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1768992046536,
+      "link": null,
+      "locked": false,
+      "text": "4,8,12,16,20,24\n6,12,18,24",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "baseline": 43,
+      "containerId": null,
+      "originalText": "4,8,12,16,20,24\n6,12,18,24",
+      "lineHeight": 1.25,
+      "index": "a0",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

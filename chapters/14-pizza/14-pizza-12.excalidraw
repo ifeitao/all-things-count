@@ -1,0 +1,52 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "type": "text",
+      "version": 234,
+      "versionNonce": 1863770988,
+      "isDeleted": false,
+      "id": "812Dy2AH",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": -475.5475432816098,
+      "y": -119.79296875,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "width": 801.7219848632812,
+      "height": 58.65485514728678,
+      "seed": 760985309,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "boundElements": [],
+      "updated": 1768992420077,
+      "link": null,
+      "locked": false,
+      "fontSize": 46.923884117829424,
+      "fontFamily": 5,
+      "text": "最多切披萨的块数=(刀数+1)×刀数÷2+1",
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "最多切披萨的块数=(刀数+1)×刀数÷2+1",
+      "lineHeight": 1.25,
+      "baseline": 44.99999999999998,
+      "index": "a0",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
