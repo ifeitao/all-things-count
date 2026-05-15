@@ -40,7 +40,3 @@ number-sections: false
 2. 问答教学
 3. 拓展练习
 4. 学生自我总结
-
-::: {.column-margin}
-*家长小贴士*：此处留空，待后续完善。
-:::
