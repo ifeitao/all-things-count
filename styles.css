@@ -1,22 +1,5 @@
 /* 《万物皆有数》自定义样式 */
 
-/* 侧边栏样式 */
-.column-margin {
-  background-color: #f8f9fa;
-  border-left: 3px solid #007bff;
-  padding: 1rem;
-  margin: 1rem 0;
-  font-size: 0.9rem;
-}
-
-.column-margin::before {
-  content: "💡 家长小贴士";
-  display: block;
-  font-weight: bold;
-  color: #007bff;
-  margin-bottom: 0.5rem;
-}
-
 /* 对话样式 */
 .dialogue {
   margin: 1rem 0;

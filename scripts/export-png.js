@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * PNG 导出脚本
- * 使用 excalidraw-brute-export-cli 导出高质量 PNG (2x 分辨率)
+ * 使用 @moona3k/excalidraw-export 导出高质量 PNG (2x 分辨率)
  */
 
 const fs = require('fs');
@@ -49,9 +49,9 @@ function processFile(filePath) {
 
     console.log(`[导出] ${slug}/${fileName}.excalidraw -> built_assets/${slug}/${fileName}.png`);
 
-    // Use excalidraw-brute-export-cli to export
+    // Use @moona3k/excalidraw-export to export.
     // --scale 2 for 2x resolution
-    const cmd = `npx excalidraw-brute-export-cli --input "${filePath}" --output "${outputPath}" --format png --scale 2`;
+    const cmd = `npx --yes @moona3k/excalidraw-export "${filePath}" --output "${outputPath}" --scale 2`;
 
     execSync(cmd, {
       stdio: 'pipe',
@@ -61,7 +61,11 @@ function processFile(filePath) {
     console.log(`[OK] ✓ ${slug}/${fileName}.png`);
     return true;
   } catch (e) {
+    const details = e.stderr ? e.stderr.toString().trim() : '';
     console.log(`[FAIL] ✗ ${fileName}: ${e.message}`);
+    if (details) {
+      console.log(details);
+    }
     return false;
   }
 }

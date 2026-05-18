@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@excalidraw/utils": "^0.1.2",
-    "excalidraw-brute-export-cli": "^0.4.0",
+    "@moona3k/excalidraw-export": "^0.2.1",
     "puppeteer": "^24.35.0"
   },
   "author": "易飞滔",
