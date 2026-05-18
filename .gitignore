@@ -159,6 +159,7 @@ fonts/*.ttf
 fonts/*.otf
 fonts/*.woff
 fonts/*.ttc
+fonts/*/*.ttf
 
 # ----------------------------------------
 # 测试和覆盖率
@@ -197,3 +198,5 @@ _typst/cache/
 # ========================================
 
 /.quarto/
+
+/.luarc.json

@@ -59,10 +59,16 @@ format:
       - margin=2.5cm
     mainfont: "LXGW WenKai"
     sansfont: "Heiti SC"
-    monofont: "Sarasa Mono SC"
+    monofont: "SarasaMonoSC"
+    monofontoptions:
+      - Path=fonts/sarasa/
+      - Extension=.ttf
+      - UprightFont=*-Regular
+      - BoldFont=*-Bold
+      - ItalicFont=*-Italic
+      - BoldItalicFont=*-BoldItalic
     CJKmainfont: "LXGW WenKai"
     CJKsansfont: "Heiti SC"
-    CJKmonofont: "Sarasa Mono SC"
 
 execute:
   echo: false
