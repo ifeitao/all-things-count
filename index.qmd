@@ -38,8 +38,8 @@ number-sections: false
 
 网页版随时可读；想存进手机、电子书阅读器或打印出来，下载这两个文件：
 
-- [EPUB（手机、电子书阅读器）](https://github.com/ifeitao/parent-loop/releases/latest/download/parent-loop.epub)
-- [PDF（A4，适合打印）](https://github.com/ifeitao/parent-loop/releases/latest/download/parent-loop.pdf)
+- [EPUB（手机、电子书阅读器）](https://github.com/ifeitao/all-things-count/releases/latest/download/all-things-count.epub)
+- [PDF（A4，适合打印）](https://github.com/ifeitao/all-things-count/releases/latest/download/all-things-count.pdf)
 
 ## 章节导航
 

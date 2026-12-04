@@ -11,6 +11,7 @@ book:
   subtitle: "程序员爸爸的亲子逻辑手稿"
   author: "易飞滔"
   date: "2026"
+  description: "All Things Count — a programmer dad answers his son's questions about numbers. 18 conversations about the numbers hiding in everyday life."
   
   chapters:
     - index.qmd
@@ -47,13 +48,13 @@ format:
     date-format: "YYYY"
     
   epub:
-    output-file: parent-loop
+    output-file: all-things-count
     toc: true
     number-sections: true
 
   # PDF 走 typst（本机装了 typst；xelatex 那套要 TinyTeX，没装）
   typst:
-    output-file: parent-loop
+    output-file: all-things-count
     toc: true
     number-sections: true
     include-in-header: _typst/custom.typ

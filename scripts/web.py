@@ -28,8 +28,8 @@ PDF_DIR = os.path.join(ROOT, "_output-pdf")
 STAGE = os.path.join(ROOT, "_pages-stage")
 VENV_BIN = os.path.join(ROOT, ".venv", "bin")
 
-ASSET_EPUB = "parent-loop.epub"          # 附件用 ASCII 名，下载链接才不乱码
-ASSET_PDF = "parent-loop.pdf"
+ASSET_EPUB = "all-things-count.epub"          # 附件用 ASCII 名，下载链接才不乱码
+ASSET_PDF = "all-things-count.pdf"
 
 # 压图阈值：超过这个体积的 PNG 才处理
 BIG_PNG_BYTES = 250 * 1024
@@ -224,7 +224,34 @@ def optimize_images():
     print("  整站 %.1f MB" % (total / 1e6))
 
 
-def build(with_epub=True, with_pdf=False):
+def is_stale():
+    """_output 是否比书稿旧。站点仓库发布时会先跑 build --if-stale，
+    只改了首页文案的提交不该等 Quarto 重排整本书。"""
+    marker = os.path.join(OUT, "index.html")
+    if not os.path.isfile(marker):
+        return True
+    built_at = os.path.getmtime(marker)
+
+    skip_dirs = {".git", "node_modules", ".venv", "built_assets", "_output",
+                 "_output-epub", "_output-pdf", "_pages-stage", ".quarto"}
+    exts = {".qmd", ".yml", ".css", ".lua", ".typ", ".excalidraw",
+            ".png", ".jpg", ".jpeg"}
+
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in skip_dirs]
+        for name in files:
+            if os.path.splitext(name)[1].lower() in exts:
+                if os.path.getmtime(os.path.join(base, name)) > built_at:
+                    print("  需要重建：%s 比 _output 新" % os.path.relpath(
+                        os.path.join(base, name), ROOT))
+                    return True
+    return False
+
+
+def build(with_epub=True, with_pdf=False, if_stale=False):
+    if if_stale and not is_stale():
+        print("  _output 是最新的，跳过渲染")
+        return
     export_pngs()
     render_html()
     if with_epub:
@@ -238,7 +265,7 @@ def publish_pages():
     """把纯网页版（不含 EPUB）推到 gh-pages 分支，GitHub Pages 从那里发布。
 
     站点里所有链接都是相对路径（连 excalidraw.lua 生成的图也是 ../../built_assets/…），
-    所以放在 /parent-loop/ 这种子路径下也不会坏。
+    所以放在 /all-things-count/ 这种子路径下也不会坏。
     """
     build(with_epub=False)
     if os.path.isdir(STAGE):
@@ -253,7 +280,7 @@ def publish_pages():
     run(git + ["add", "-A"])
     run(git + ["-c", "user.name=易飞滔", "-c", "user.email=ifeitao@users.noreply.github.com",
                "commit", "-q", "-m", "web: 在线阅读版（quarto html）"])
-    run(git + ["push", "-f", "https://github.com/ifeitao/parent-loop.git", "gh-pages"])
+    run(git + ["push", "-f", "https://github.com/ifeitao/all-things-count.git", "gh-pages"])
     print("  pushed → gh-pages")
 
 
@@ -264,14 +291,14 @@ def publish_release(tag):
     for a in assets:
         if not os.path.isfile(a):
             raise SystemExit("缺少附件：%s" % a)
-    notes = "《万物皆有数：程序员爸爸的亲子逻辑手稿》—— 在线版 https://ifeitao.github.io/parent-loop/"
+    notes = "《万物皆有数：程序员爸爸的亲子逻辑手稿》—— 在线版 https://yifeitao.com/all-things-count/"
     exists = subprocess.run(["gh", "release", "view", tag], cwd=ROOT,
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
     if exists:
         run(["gh", "release", "upload", tag, *assets, "--clobber"])
     else:
         run(["gh", "release", "create", tag, *assets, "--title", tag, "--notes", notes])
-    print("  release → https://github.com/ifeitao/parent-loop/releases/tag/%s" % tag)
+    print("  release → https://github.com/ifeitao/all-things-count/releases/tag/%s" % tag)
 
 
 def serve():
@@ -285,10 +312,12 @@ def main():
     ap.add_argument("action", choices=["build", "pages", "release", "serve"])
     ap.add_argument("tag", nargs="?", default="v2026.12", help="release 用的 tag")
     ap.add_argument("--no-epub", action="store_true", help="build 时跳过 EPUB")
+    ap.add_argument("--if-stale", action="store_true",
+                    help="build 时只在书稿比 _output 新才重建（站点发布用）")
     args = ap.parse_args()
 
     if args.action == "build":
-        build(with_epub=not args.no_epub)
+        build(with_epub=not args.no_epub, if_stale=args.if_stale)
     elif args.action == "pages":
         publish_pages()
     elif args.action == "release":
