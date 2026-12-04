@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="All Things Count — a programmer dad answers his son’s questions about numbers. 18 conversations about the numbers hiding in everyday life.">
+
+<title>5&nbsp; 插队一定不合理吗？ – 万物皆有数</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../chapters/06-locks-keys/index.html" rel="next">
+<link href="../../chapters/04-cicada/index.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01-world-cup/index.html">正文</a></li><li class="breadcrumb-item"><a href="../../chapters/05-queue/index.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">插队一定不合理吗？</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../../">万物皆有数</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">正文</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/01-world-cup/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">为什么足球世界杯需要64场比赛？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/02-movie-rating/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">电影评分怎么来？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/03-pi/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">为什么圆周率是3.14</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/04-cicada/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">甲申三百年祭与十七年蝉</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/05-queue/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">插队一定不合理吗？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/06-locks-keys/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">钥匙开锁问题</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/07-discount/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">打折促销的秘密</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/08-apple-bomb/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">苹果和炸弹游戏</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/09-stock/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">股票投资只需要小学数学？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/10-multiplication-table/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">九九乘法表的秘密</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/11-gashapon/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">扭蛋机与理发会员卡</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/12-frog-stairs/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">一只下楼梯的青蛙</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/13-zero-score/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">如何才能考零分</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/14-pizza/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">披萨与西瓜之披萨篇</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/15-alien-math/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">外星人数学</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/16-chopsticks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">拿筷子的数学</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/17-trees-bricks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">种树与铺砖</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/18-bread-calories/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">1块半面包的热量</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01-world-cup/index.html">正文</a></li><li class="breadcrumb-item"><a href="../../chapters/05-queue/index.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">插队一定不合理吗？</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">插队一定不合理吗？</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>爸爸，有三个人到面馆吃面，每个人点的面不一样，甲点的面需要做5分钟，乙要做3分钟，丙要做7分钟，要怎么安排才最好呢？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你在看统筹安排的题么？你觉得要怎么安排呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我知道，我是想考考你，要先安排时间短的，先3分钟的，然后是5分钟的，7分钟的，一共等待3*3+5*2+7*1=26分钟。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好，不过不是我教过你的么，干嘛要来考我。其实也不一定要用乘法来算，你可以列一个表，写出来每个人的到达时刻，完成时间。</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">做面时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3-0=3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">3+5=8</td>
+<td style="text-align: left;">8-0=8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">3+5+7=15</td>
+<td style="text-align: left;">15-0=15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总26分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你可以验算下，按这个表来算，是不是也是总等待时间26分钟。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>好神奇，为什么呢？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>这里到达时间都是0，所以主要看完成时间，你看看完成时刻是不是刚好3个3，2个5，1个7，其实这就是你用的乘法算法的来源。可是你发现一个问题没有，我们这里假设这三个人是同时到达面馆的，可是实际中总有先来后到，比如我们假设甲先到，1秒钟后乙到，再1秒后丙到，这个1秒钟的差别相比做面的时间很小，基本上不影响我们的计算。所以按你之前的算法，应该是怎么安排？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我觉得安排的方法不变吧。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，如果只是考虑总等待时间最小，还是应该按之前的算法，毕竟1秒钟影响不大。但是问题出现了，甲最先到，但是被安排到了第2个吃面，如果你是甲，你会觉得公平吗？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不公平，因为先到却不能先吃。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，确实有问题。在你们小学生做的这类统筹安排的题目里面，一般都假设排队的人是同时到的，但实际情况要复杂得多。我们假设甲乙丙分别在0，1，2分钟到达面馆。先按照先来后到安排，算一下总等待时间。（悠悠和爸爸一起填表）</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">到达时间</th>
+<th style="text-align: left;">做面时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">5-0=5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">5+3=8</td>
+<td style="text-align: left;">8-1=7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">5+3+7=15</td>
+<td style="text-align: left;">15-2=13</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总25分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>再按照做面时间短的优先来算。这里有点不合理的地方，就是甲先到了，做面的人却要等到乙到达后才开始，乙的面完成的时刻是第4分钟而不是第3分钟，所以最后算出来总时间比先来后到的方法还要长。主要是第1分钟，做面的人空闲下来了。</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">做面时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4-1=3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">4+5=9</td>
+<td style="text-align: left;">9-0=9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">4+5+7=16</td>
+<td style="text-align: left;">16-2=14</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总26分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>所以一般情况下，如果每个人的面需要的时间相差并不大，比如3到7分钟，这时候可能按先来后到的顺序既更公平，总的等待时间也更少。总之不能让客人等着，而厨师却闲下来。但是还有另外更复杂的情况，比如我们假设其他条件不变，甲做面的时间需要30分钟。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>什么面需要那么久啊？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>这只是一种假设。那我们不说吃面的问题，想一想银行办业务，有的人的业务很简单，只需要三五分钟，而有的人要办的业务很复杂，需要半个小时。我们还是先算下按先来后到，需要的总等待时间。</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">业务办理时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30-0=30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">30+3=33</td>
+<td style="text-align: left;">33-1=32</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">30+3+7=40</td>
+<td style="text-align: left;">40-2=38</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总100分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>我们再按业务办理时间从短到长来排队，算一下总等待时间。在这种情况下，我们发现按从短到长的顺序来办理，总的等待时间要少得多。你觉得为什么这种情况下把甲放到最后比较好呢？</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">业务办理时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4-1=3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">4+7=11</td>
+<td style="text-align: left;">11-2=9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">4+7+30=41</td>
+<td style="text-align: left;">41-0=41</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总53分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>因为他的时间最长。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错，因为他的业务办理时间实在太长了，到达时间那一点点差异没啥影响，总之把他放在前面办理，所有的人都会跟着倒霉，要等很长的时间。这种情况下你还觉得先来后到是公平的么？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我不知道，感觉好像都有道理。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>确实，很多时候所谓的公平，要看从什么角度来看。但大家首先都能接受的规则还是先来后到，因为不会有人听你说因为要总等待时间最短，所以我先到的要等后面的人先办完，那样对这个具体的人来说，感觉太不好了。所以实际上人们会设计一些更加隐蔽和折衷的”插队”方案。首先银行和很多办事部门，它都是有很多窗口的，比如我们上次去给你办港澳通行证，是不是先拿了一个排队的号码，然后干什么了？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>然后就去窗口办手续。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>是先等叫号再去窗口，你在叫号之前知道我们要去哪个窗口吗？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不知道。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>是的，它的规则是哪个窗口先有空，哪个窗口就叫下一个号码，虽然有很多窗口，但是所有的人都是排的同一个队伍，这叫作单队列多窗口排队。我们刚才的问题不变，还是甲乙丙三个人办银行业务，现在有两个窗口，1号窗口和2号窗口，我们按照这种排队方法，再算下总等待时间。假设最先到的甲由1号窗口服务，由于他要办理很长的时间，后来到乙和丙都会去到2号窗口。</p>
+</div>
+<p><img src="../../built_assets/05-queue/05-queue-01.png" class="img-fluid"></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">窗口编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">业务办理时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30-0=30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4-1=3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">4+7=11</td>
+<td style="text-align: left;">11-2=9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总42分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>感觉总等待时间一下子少了好多啊。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>这个很自然啊，因为多了一个窗口，乙和丙都不需要等甲办完了。其实在这种叫号系统出来前，排队是一个很麻烦的事情，我们需要自己去选择队伍，而且不能离开，否则排的位置就没了。现在假设你是第3个到的丙，你看到两个窗口都有人，你会选择排在哪个人后面呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>当然是排在乙后面啊，不用等那么久。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>是这样没错，但是关键是真的去排队的时候，你根本不知道各个窗口排队中的人要办多久的业务，只能凭运气猜了。现在我们假设丙选择错误到了1号窗口，而且选了就不能改变，再算一下总的的等待时间。</p>
+</div>
+<p><img src="../../built_assets/05-queue/05-queue-02.png" class="img-fluid"></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">人员编号</th>
+<th style="text-align: left;">窗口编号</th>
+<th style="text-align: left;">到达时刻</th>
+<th style="text-align: left;">业务办理时间</th>
+<th style="text-align: left;">完成时刻</th>
+<th style="text-align: left;">等待时间=完成时刻-到达时刻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">甲</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">30-0=30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">乙</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4-1=3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">丙</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">30+7=37</td>
+<td style="text-align: left;">37-2=35</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">汇总68分钟</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>一下子多了好多时间。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>假如真的只有3个人还好，看到2号窗口空出来，丙可以跳槽过去。但是实际生活中队伍都很长，很可能你排在一个队伍的中间，看到另外一支队伍进度很快，而自己的队伍进度很慢。这种多队列多窗口的排队方法总等待时间会变大，给人的体验也很不好，所以现在基本被淘汰了。这种方法兼顾了先来后到和总等待时间，主要是通过一个队列，哪个窗口有空就优先服务，这样大家不会都被业务办理时间长的人卡住。除了这种排队方法，还有一种兼顾总等待时间的方法，你还记得我们去逛宜家么？我们结账的时候是怎么排队的？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>记得啊，好像就是直接排队了，也没有叫号。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>我觉得像宜家或者超市这种地方，它可能没有那么大的空余地方给大家等着叫号排队，只能让大家直接排队了。但是你可能没注意到的是，宜家购物结账的窗口分为大件和小件，一般来说，小件物品结账比较快，大件物品结账比较慢，让买小件物品的人单独排队，相当于把业务办理时间短的人插队了，很多超市也有类似的快速结账通道，给只买了一两件商品的人一个插队的机会。说了这么半天，你现在觉得插队一定是不合理的吗？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不一定。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>为什么呢？什么情况下可以插队呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>说不太清楚，应该是让东西买得少的人先走吧。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，差不多是这个意思，为了让总等待时间最少，需要把业务办理时间短的往前排。但是也不能完全这样，需要兼顾先来后到的原则，所以会有各种变相支持插队的排队方法，比如银行的单队列叫号系统，以及超市的快速结账通道。关于排队，今天我们先聊到这里吧。</p>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../../chapters/04-cicada/index.html" class="pagination-link" aria-label="甲申三百年祭与十七年蝉">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">甲申三百年祭与十七年蝉</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../chapters/06-locks-keys/index.html" class="pagination-link" aria-label="钥匙开锁问题">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">钥匙开锁问题</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

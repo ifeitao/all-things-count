@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="All Things Count — a programmer dad answers his son’s questions about numbers. 18 conversations about the numbers hiding in everyday life.">
+
+<title>3&nbsp; 为什么圆周率是3.14 – 万物皆有数</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../chapters/04-cicada/index.html" rel="next">
+<link href="../../chapters/02-movie-rating/index.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01-world-cup/index.html">正文</a></li><li class="breadcrumb-item"><a href="../../chapters/03-pi/index.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">为什么圆周率是3.14</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../../">万物皆有数</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">正文</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="展开或折叠此栏">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/01-world-cup/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">为什么足球世界杯需要64场比赛？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/02-movie-rating/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">电影评分怎么来？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/03-pi/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">为什么圆周率是3.14</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/04-cicada/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">甲申三百年祭与十七年蝉</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/05-queue/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">插队一定不合理吗？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/06-locks-keys/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">钥匙开锁问题</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/07-discount/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">打折促销的秘密</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/08-apple-bomb/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">苹果和炸弹游戏</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/09-stock/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">股票投资只需要小学数学？</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/10-multiplication-table/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">九九乘法表的秘密</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/11-gashapon/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">扭蛋机与理发会员卡</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/12-frog-stairs/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">一只下楼梯的青蛙</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/13-zero-score/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">如何才能考零分</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/14-pizza/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">披萨与西瓜之披萨篇</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/15-alien-math/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">外星人数学</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/16-chopsticks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">拿筷子的数学</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/17-trees-bricks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">种树与铺砖</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/18-bread-calories/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">1块半面包的热量</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01-world-cup/index.html">正文</a></li><li class="breadcrumb-item"><a href="../../chapters/03-pi/index.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">为什么圆周率是3.14</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">为什么圆周率是3.14</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>爸爸，我在一个本书上看到说圆周率是3.14，圆周率是什么呢？为什么是3.14呢？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>这个问题其实很复杂，我可能只能给你解释清楚一小部分。首先，你知道圆是什么吗？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>知道啊，球是圆的，杯子口也是圆的。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你说得没错，不过这些都是生活中圆的例子，在数学上，我们需要更精确的说法。我现在给你画一个圆，你帮我找一下它的中心在哪里？</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-01.png" class="img-fluid" width="300"></p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>大概在这里吧。（画了图中的红点）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>好的，这个中心点我们叫它圆心。那现在我们画一些线，从圆的中心到边边上，这些线有什么特点呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>看起来都一样长。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>是的，这就是画圆的方法，也是圆的定义，你想象下，图中的箭头绕着中心转一圈，是不是就出现了一个圆。你用过圆规吗？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我有一个圆规，可是不知道怎么用。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>那我教你。</p>
+</div>
+<div class="d d-note">
+<p>（悠悠学会了使用圆规的基本方法）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>我们用圆规画圆的时候，是不是有一根针固定，这个就是圆心，另外一只脚张开有多大，是不是决定了这个圆有多大？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>嗯，最大能画多大呢？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你用圆规试一下不就知道了。要看这个圆规有多长，还要看它能张多大。我们可以给这个脚张开的大小起一个名字，就叫做半径。为什么叫半径呢？有个半字，就是径的一半，而径就是宽度的意思。我现在画两个圆，你说哪个宽呢？</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-02.png" class="img-fluid" width="300"></p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>右边的宽。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，你能帮我画出它们的宽度吗？</p>
+</div>
+<div class="d d-note">
+<p>（悠悠画出圆的宽度，图中的红线）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，我注意到你画的线尽量放在最宽的地方了，为什么呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>因为就是要找最宽的地方吧。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，很好的直觉，如果不是最宽的地方，可以画出不同长度的线来（图中的绿线），就没有办法比较了。然后，你现在再帮我画一下这两个圆的中心点。</p>
+</div>
+<div class="d d-note">
+<p>（画出图中黑色的点）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，我发现你不自觉的把中心点画在了刚才的宽度线上。其实就是我们要找最宽的一条线，必然会经过圆心，从圆心到边上的长度，我们刚才说过叫什么？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>忘了。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>刚才说过叫半径，就是从圆心到边边上的距离。你看下，这个宽度线和半径有什么关系？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>两倍的关系。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，宽度就叫径，也叫直径，就是在圆上找最长的一条直线。它的一半就叫半径。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>原来是这样。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>后面为了理解起来简单一些，我们先不管半径了，直接记住直径就是圆的宽度就行了。圆周率就是和圆的宽度有关系的。你有没有发现，所有的圆都长得很像？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>嗯，是很像。不过什么叫长很像？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你很直观的理解就行了。比如我随便画几个三角形和长方形，他们是不是都长得不一样，而我随便画两个正方形，除了大小不一样之外，是不是胖瘦程度都不一样？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我知道了，所有的圆都长得一样胖。</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-03.png" class="img-fluid" width="300"></p>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错，其实还有一种椭圆，它们就长得胖瘦程度各种各样了。所有的圆都是长得很均匀的胖瘦，所以我们只用直径一个数字就能描述它的大小，因为它各个方向上都一样胖瘦。你想知道什么叫圆周率，那首先得先知道什么叫圆周，其实很简单，就是圆边上的这一圈，就叫圆周，比如这个杯子的杯口，就是一个圆周。圆周率是为了求圆周的长度而出现的。我们刚才讲过，通过什么能决定一个圆的大小呢？圆心还是直径？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>是直径。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错，那直径有多大，是不是就决定了圆周，也就是绕着圆走一圈有多大？比如有两个圆，他们的直径一样大，那他们的圆周是一样大的么？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>是一样大的。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，直径一样，那圆周也一样。现在有一个困难一点的问题，如果右边的圆的直径是左边的圆的直径的两倍，那右边的圆的周长是左边的圆的几倍呢？你猜一下。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我猜是两倍吧。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，确实是两倍，但是要证明这一点很困难，今天我们先不管。现在我有一个新的问题，假设我知道左边的圆的周长是3，那右边的圆周长是几呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我猜是6。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好，刚才我们说了右边的圆的周长会是左边的2倍。现在我们考虑复杂一点的问题，我给你画一个表，左边一列是直径，右边是周长，我们现在假设直径是1的时候周长是3，你可以尝试填一下这个表</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">直径</th>
+<th style="text-align: left;">周长</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">12</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-note">
+<p>（悠悠填表）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，为什么你要填6,9,12呢。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我发现是3的倍数。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，周长是直径的3倍，对不对。这个3就是圆周率。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不对吧，圆周率是3.14啊。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>你说得很好，我们刚才只是假设圆周率是3，但究竟是多少，不知道，我现在假设圆周率是4，也就是说，假设直径是1的时候，周长是4，这个表就变了。你能帮我再填下么？</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">直径</th>
+<th style="text-align: left;">周长</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">16</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-note">
+<p>（悠悠填表）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>在第一个表和第二个表中，周长除以直径分别等于多少？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>等于3和4。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，关于圆周率究竟等于多少，需要更深入的研究，但是我们发现直径越大，圆周就越大，或者说，周长除以直径是一个固定的数，这个固定的数是多少呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>3么？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>这个固定的数到底是多少不确定，但是一定是一个固定的数，我们就叫它圆周率。写成算式就是：圆周率=周长÷直径。对圆周率有一个特别的字母代表它，就叫做π。所以上面的表，准确的写法应该是：</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">直径</th>
+<th style="text-align: left;">周长</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">π</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2个π</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<p>你帮我补充下这个表。</p>
+<div class="d d-note">
+<p>（悠悠填表）</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">直径</th>
+<th style="text-align: left;">周长</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">π</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2个π</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3个π</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4个π</td>
+</tr>
+</tbody>
+</table>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，假设我们知道了π的具体大小，要算4个π要怎么算呢？加减乘除，用什么？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>用乘法。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，所以这个表可以简单一点写成。</p>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">直径</th>
+<th style="text-align: left;">周长</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">π</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2xπ</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3xπ</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">4xπ</td>
+</tr>
+</tbody>
+</table>
+<p>我们知道了直径后，是不是查表就可以知道周长了。反过来，刚才的公式告诉我们要求圆周率的话，是不是要用周长除以直径？我们如果算出来直径为1的圆的周长，是不是就是算出了π，因为一个数除以1，会怎样？</p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>还是原来的数。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好。所以关键问题是，我们要算直径是1的时候，周长是几，也就知道了圆周率，也就知道了其他直径的时候，周长是几。中国古代有周三径一的说法，就是说直径是1的时候，周长是3，那按这种说法，圆周率是几呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>圆周率是3么？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好。其实我们很容易证明直径是1的时候，周长是接近于3的。首先我们很容易证明周长大于2。现在假设有一个圆形的小花园，它的直径是1，你要从小花园的一头走到另外一头，从最中间的小径走，也就是走法a，你要走多长？</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-04.png" class="img-fluid" width="300"></p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我觉得是1。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，因为直径就是经过中心的。现在，换一种走法，从圆的边边上走，也就是走法b，你要走多长呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不知道。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>那和走法a比较呢，那个路线长？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>明显是b。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，所以a&lt;b。现在再换一种走法，往外面的正方形走，也就是路径c，c和b哪个长？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>c比较长。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，所以a&lt;b&lt;c。现在我们假设按照刚才的走法再走回来，是不是变成了2a&lt;2b&lt;2c。走两次a就是说我走过去再走回来，直径是1，走了多远。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>走了两次，所以是2。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，走了两个b，也就是绕圆一周，要走多远呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>不知道。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，不知道，但是这个距离和圆的周长是什么关系？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>一样的。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的，2倍的b就是圆的周长，因为现在这个直径是1，周长除以直径1，数字不变，所以它的周长也就等于圆周率。就是说，我们走花园一圈的长度2b就是圆周率π。所以2b大于2a，也就是圆周率π大于2。再看看2倍c，就是相当于绕外面那个正方形一圈，一共要走多远呢？注意直径是1。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>应该是4吧。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好，所以2b小于2c，也就是说绕圆一周的长度π是小于绕外面的正方形一周的，π小于4。综合起来看？是不是π在2和4之间。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>太神奇了。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>我们可以做个简单的试验，来算一下圆周率，看是不是在2和4之间。我们现在有一根线，你可以帮我量一下它的长度吗？</p>
+</div>
+<div class="d d-note">
+<p>（量线的长度）</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>我看大概是11。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>我们今天是做一个大概的试验，就记成11厘米吧。现在，你可以用这根线围成一个圆，要尽量圆一些。</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-05.png" class="img-fluid" width="300"></p>
+<div class="d d-note">
+<p>（用线围成一个圆）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，再帮忙画一个直径出来。</p>
+</div>
+<div class="d d-note">
+<p>（画直径）</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>然后量一下直径的长度。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>大概是4。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，那直径记成4厘米。回顾一下刚才的公式，圆周率等于什么除以什么？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>等于周长除以直径。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>那刚才周长是11，直径是4，圆周率是多少呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>11除以4，等于2余3。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>很好，如果用计算器把小数也算出来，就是2.75。所以通过我们的试验，求出来圆周率等于多少？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>2.75。可是圆周率不是3.14么？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错，所以我们这个试验非常不精确，但是大概也能发现圆周率确实是在2和4之间的。其实我们还可以很简单的证明圆周率是大于3的。你再看刚才的小花园，我们在里面画一个正六边形。</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-06.png" class="img-fluid" width="300"></p>
+<p>按照这个正六边形走一圈，也就是走2个d的的距离，和绕着圆圈圈走，哪个距离比较长呢？</p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>绕着圆走比较远。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错，所以2d小于2b，我们看下2倍d的距离是多少，正六边形的每条边的长度都是直径的一半，所以6个边就是6乘以0.5，等于多少呢？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>没学过。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>0.5就是1的一半，2个0.5就是1，所以6个0.5是多少？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>是3。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好，所以我们知道了。2d就是3，所以π是大于3的，结合前面我们算的，π的值应该在3和4之间。再要精确的计算就很困难了，但刚才的算法给了我们一个思路。我们用边数更多的多边形去靠近这个圆。比如，我们再把六边形每条边都往外面扩成这样，变成了多少条边？</p>
+</div>
+<p><img src="../../built_assets/03-pi/03-pi-07.png" class="img-fluid" width="300"></p>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>变成了12条。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>非常好，如果再多扩几次，就变成了24边形状，48边形，96边形。然后用一些三角形的计算方法是可以求出这些边的长度的。边数越多，就越接近圆，用这个多边形的周长模拟圆周率也就越准确。刚才用正六边形模拟的时候，圆周率近似是3。如果是正96边形，大概就能算出来是3.14了，但是3.14也不是一个准确的数，而是近似数，只要一直把边数增多，就能一直算下去。这种算法就叫做割圆术。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>那最后能算完么？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>算不完，无穷无尽的。但是我们不需要把它算完，只需要算到自己需要的精确度的位数就可以了，日常使用的时候，其实3.14就已经很精确了。所以，最后问你一个问题，你猜如果圆周率有一个纪念日的话，是几月节日？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>3月14日么？</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>答对了。3月14日就是圆周率日，π day。我们可以吃点圆形的食物纪念下。</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>比如榴莲披萨！</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>可以的，下次π day要记起来这件事情。总结一下，我们首先知道了圆的画法也是定义，就是绕着圆心，一圈下来的距离都不变。然后我们知道了所有的圆都长得差不多，差不多是什么意思？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>就是一样胖。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>嗯，所以我们量一下一个圆有多宽，或者说有多胖，这叫做直径，它刚好是半径的几倍？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>两倍。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>对的。直径一样的圆，周长也一样，直径是2倍，周长也变成2倍。周长除以直径是一个固定的值，也就是圆周率。我们通过在圆的外面和里面画多边形的方法，算出了圆周率在几和几之间？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>3和4之间。</p>
+</div>
+<div class="d d-dad">
+<p><span class="sp">爸爸：</span>没错。然后我们还做了试验，用一根线围成一个圆，量出直径，再用线的长度除以直径得到圆周率，不过我们的试验很不精确，只得到了2.85这样的值。最后，我们还知道了3月14日应该怎么庆祝？</p>
+</div>
+<div class="d d-kid">
+<p><span class="sp">悠悠：</span>吃榴莲披萨！</p>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../../chapters/02-movie-rating/index.html" class="pagination-link" aria-label="电影评分怎么来？">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">电影评分怎么来？</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../chapters/04-cicada/index.html" class="pagination-link" aria-label="甲申三百年祭与十七年蝉">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">甲申三百年祭与十七年蝉</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
