@@ -283,6 +283,26 @@ pre {
   font-size: 0.84rem;
   line-height: 1.7;
   max-width: var(--reading);
+  overflow-x: auto;
+}
+
+/* 长代码行在书页宽度里折行，而不是被裁掉（Quarto 自带的 pre > code.sourceCode
+   把 white-space 定成 pre，这里要压过它） */
+div.sourceCode {
+  background: none;
+}
+
+pre,
+pre > code,
+pre > code.sourceCode {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+pre > code,
+pre > code.sourceCode {
+  display: block;
 }
 
 code {
