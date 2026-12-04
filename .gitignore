@@ -59,6 +59,7 @@ built_assets/
 _output/
 _output-epub/
 _output-pdf/
+_release/
 _pages-stage/
 .venv/
 site_libs/

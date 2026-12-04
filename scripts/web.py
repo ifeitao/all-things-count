@@ -25,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_output")
 EPUB_DIR = os.path.join(ROOT, "_output-epub")
 PDF_DIR = os.path.join(ROOT, "_output-pdf")
+RELEASES = os.path.join(ROOT, "_release")      # 只有发布附件（EPUB/PDF），不进网页版
 STAGE = os.path.join(ROOT, "_pages-stage")
 VENV_BIN = os.path.join(ROOT, ".venv", "bin")
 
@@ -66,7 +67,8 @@ def render_epub():
     if os.path.isdir(EPUB_DIR):
         shutil.rmtree(EPUB_DIR)
     run(["quarto", "render", "--to", "epub", "--output-dir", EPUB_DIR])
-    dst = os.path.join(OUT, ASSET_EPUB)
+    os.makedirs(RELEASES, exist_ok=True)
+    dst = os.path.join(RELEASES, ASSET_EPUB)
     shutil.copy2(_single_artifact(EPUB_DIR, ".epub"), dst)
     optimize_epub(dst)
     print("  epub → %s (%.1f MB)" % (ASSET_EPUB, os.path.getsize(dst) / 1e6))
@@ -77,7 +79,8 @@ def render_pdf():
     if os.path.isdir(PDF_DIR):
         shutil.rmtree(PDF_DIR)
     run(["quarto", "render", "--to", "typst", "--output-dir", PDF_DIR])
-    dst = os.path.join(PDF_DIR, ASSET_PDF)
+    os.makedirs(RELEASES, exist_ok=True)
+    dst = os.path.join(RELEASES, ASSET_PDF)
     shutil.copy2(_single_artifact(PDF_DIR, ".pdf"), dst)
     print("  pdf  → %s (%.1f MB)" % (ASSET_PDF, os.path.getsize(dst) / 1e6))
 
@@ -287,7 +290,7 @@ def publish_pages():
 def publish_release(tag):
     """EPUB / PDF 挂到 GitHub Release；网页上那两个下载链接指向 latest/download/<文件名>。"""
     build(with_epub=True, with_pdf=True)
-    assets = [os.path.join(OUT, ASSET_EPUB), os.path.join(PDF_DIR, ASSET_PDF)]
+    assets = [os.path.join(RELEASES, ASSET_EPUB), os.path.join(RELEASES, ASSET_PDF)]
     for a in assets:
         if not os.path.isfile(a):
             raise SystemExit("缺少附件：%s" % a)
