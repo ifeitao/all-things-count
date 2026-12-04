@@ -57,6 +57,10 @@ built_assets/
 
 # 渲染的文档和构建产物
 _output/
+_output-epub/
+_output-pdf/
+_pages-stage/
+.venv/
 site_libs/
 *.html
 *.pdf

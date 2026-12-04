@@ -1,6 +1,180 @@
-/* 《万物皆有数》自定义样式 */
+/* 《万物皆有数》自定义样式
+   ---------------------------------------------------------------------------
+   这一份只管 HTML 输出（Quarto 的 html 格式才读 css）。
+   取色沿用 secevo 那五个：宣纸白作底、墨黑作字、进化绿给爸爸、火种红给悠悠。
+   --------------------------------------------------------------------------- */
 
-/* 对话样式 */
+/* == 设计令牌 ============================================================= */
+
+:root {
+  --paper: #f5f2ea;         /* 宣纸白 */
+  --paper-deep: #ece7d9;    /* 比纸深一档：侧栏、代码块、提示框 */
+  --paper-line: #d9d3c3;
+  --ink: #1e1e1c;           /* 墨黑 */
+  --ink-2: #4b4b45;
+  --ink-3: #7b7b72;
+  --green: #1f4d3a;         /* 进化绿：爸爸 */
+  --green-deep: #16382a;
+  --moss: #a9c7b4;
+  --moss-ink: #7c9a87;      /* 苔绿作字时压深一档，纸底上才够对比 */
+  --ember: #c23f26;         /* 火种红：悠悠 */
+  --reading: 41rem;         /* 正文行宽，中文约 36 字一行 */
+
+  --serif: "Songti SC", "Source Han Serif SC", "Noto Serif SC", "Times New Roman", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, "Sarasa Mono SC", monospace;
+
+  /* Bootstrap 变量：Quarto 的 cosmo 主题全部读这几个 */
+  --bs-body-bg: var(--paper);
+  --bs-body-color: var(--ink);
+  --bs-body-font-family: var(--serif);
+  --bs-body-font-size: 1.125rem;
+  --bs-body-line-height: 1.95;
+  --bs-heading-color: var(--ink);
+  --bs-link-color: var(--green);
+  --bs-link-hover-color: var(--green-deep);
+  --bs-border-color: var(--paper-line);
+  --bs-secondary-color: var(--ink-3);
+  --bs-emphasis-color: var(--ink);
+  color-scheme: light;
+}
+
+/* == 基础排版 ============================================================= */
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.95;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: var(--green);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--green-deep);
+  text-decoration-thickness: 2px;
+}
+
+p {
+  margin: 0 0 0.85rem;
+}
+
+/* 正文行宽：中文一行 35～40 字最舒服，宽屏也别拉成一整行 */
+#quarto-document-content > p,
+#quarto-document-content > ul,
+#quarto-document-content > ol,
+#quarto-document-content > blockquote,
+#quarto-document-content > .d,
+#quarto-document-content > .callout,
+#quarto-document-content > figure {
+  max-width: var(--reading);
+}
+
+#quarto-document-content p {
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+/* == 标题 ================================================================= */
+
+h1, h2, h3, h4,
+.header-section-number,
+.chapter-number,
+.quarto-title-meta-heading {
+  font-family: var(--sans);
+  color: var(--ink);
+}
+
+#quarto-document-content h1.title,
+#title-block-header h1.title {
+  font-size: 1.95rem;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  margin: 0 0 2.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--paper-line);
+}
+
+.chapter-number {
+  color: var(--moss-ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+#quarto-document-content h2 {
+  font-size: 1.28rem;
+  margin: 2.6rem 0 0.9rem;
+  letter-spacing: 0.01em;
+}
+
+#quarto-document-content h3 {
+  font-size: 1.08rem;
+  margin: 1.9rem 0 0.6rem;
+}
+
+#quarto-document-content h2::before {
+  content: "";
+  display: block;
+  width: 1.6rem;
+  height: 2px;
+  background: var(--moss);
+  margin-bottom: 0.8rem;
+}
+
+/* == 对话 ================================================================= */
+
+/* dialogue.lua 给每段标上 .d-dad / .d-kid / .d-note */
+
+.d {
+  max-width: var(--reading);
+  margin: 0.35rem 0;
+}
+
+.d p {
+  margin: 0;
+  max-width: var(--reading);
+}
+
+.d .sp {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.94em;
+  letter-spacing: 0.06em;
+  margin-right: 0.15em;
+}
+
+.d-dad .sp {
+  color: var(--green);
+}
+
+.d-kid .sp {
+  color: var(--ember);
+}
+
+/* 孩子的话缩进一档，两个人的话就能一眼分开 */
+.d-kid {
+  padding-left: 1.9rem;
+}
+
+.d-note {
+  padding-left: 0.2rem;
+  color: var(--ink-3);
+}
+
+.d-note p {
+  font-style: italic;
+  text-align: left;
+}
+
+/* 旧的 .dialogue 写法留着，源文件里用到时仍然生效 */
 .dialogue {
   margin: 1rem 0;
   padding: 0.5rem 0;
@@ -10,54 +184,323 @@
   margin: 0.5rem 0;
 }
 
-/* 爸爸的对话 */
 .dialogue p:has(strong:first-child) {
   padding-left: 1rem;
-  border-left: 2px solid #28a745;
+  border-left: 2px solid var(--moss);
 }
 
-/* 图片居中 */
+/* == 图、表 =============================================================== */
+
 figure {
   text-align: center;
-  margin: 2rem 0;
+  margin: 2.2rem 0;
 }
 
 figure img {
   max-width: 100%;
   height: auto;
+  background: #fff;
+  border-radius: 2px;
 }
 
-/* 交互代码块样式 */
-.ojs-cell {
-  border: 1px solid #e9ecef;
-  border-radius: 8px;
-  padding: 1rem;
-  margin: 1rem 0;
-  background-color: #fafafa;
+/* 手绘/截图类插图给一条极淡的边，纸底上才站得住 */
+#quarto-document-content figure img {
+  box-shadow: 0 0 0 1px rgba(30, 30, 28, 0.06);
 }
 
-/* 表格样式 */
+figure figcaption,
+.figure-caption {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--ink-3);
+  margin-top: 0.7rem;
+  line-height: 1.7;
+}
+
 table {
   width: 100%;
-  margin: 1rem 0;
+  margin: 1.6rem 0;
   border-collapse: collapse;
+  font-size: 1rem;
 }
 
 th, td {
-  padding: 0.75rem;
-  border: 1px solid #dee2e6;
+  padding: 0.6rem 0.8rem;
+  border: 0;
+  border-bottom: 1px solid var(--paper-line);
   text-align: left;
 }
 
-th {
-  background-color: #f8f9fa;
-  font-weight: bold;
+thead th {
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--ink-3);
 }
 
-/* 响应式设计 */
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* == 提示框 =============================================================== */
+
+.callout {
+  background: var(--paper-deep);
+  border: 0;
+  border-left: 3px solid var(--moss);
+  border-radius: 2px;
+  padding: 1rem 1.2rem;
+  margin: 1.8rem 0;
+  font-size: 1rem;
+}
+
+.callout .callout-header {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0 0 0.4rem;
+}
+
+.callout .callout-body-container p:last-child {
+  margin-bottom: 0;
+}
+
+/* callout 里的标题不要再带那道短横 */
+.callout h2::before,
+.callout h3::before {
+  display: none;
+}
+
+/* == 代码（第 13 章的模拟） ================================================ */
+
+pre {
+  background: var(--paper-deep);
+  border: 1px solid var(--paper-line);
+  border-radius: 2px;
+  padding: 0.9rem 1rem;
+  font-size: 0.84rem;
+  line-height: 1.7;
+  max-width: var(--reading);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  color: var(--ink);
+  background: var(--paper-deep);
+  padding: 0.08em 0.3em;
+  border-radius: 2px;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+.cell-output,
+.cell-output-display,
+.cell-output-stdout {
+  max-width: var(--reading);
+}
+
+/* 交互代码块样式（源文件里用 {ojs} 时） */
+.ojs-cell {
+  border: 1px solid var(--paper-line);
+  border-radius: 2px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background: var(--paper-deep);
+}
+
+/* == 目录、侧栏、翻页 ===================================================== */
+
+/* 面包屑（「正文 > 1 章节名」）和下面的大标题说的是同一件事，去掉 */
+.quarto-page-breadcrumbs {
+  display: none;
+}
+
+/* 章节没有小标题时右侧目录只有一个标题、没有链接，别留这个空壳 */
+#quarto-margin-sidebar #TOC:not(:has(a)) {
+  display: none;
+}
+
+#quarto-sidebar,
+#quarto-sidebar-glass {
+  background: var(--paper);
+}
+
+#quarto-sidebar {
+  border-right: 1px solid var(--paper-line);
+  padding-top: 1.4rem;
+  font-size: 0.94rem;
+}
+
+.sidebar-title {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.98rem;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  padding-bottom: 1rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid var(--paper-line);
+}
+
+.sidebar-item-text,
+.sidebar-item .sidebar-link {
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.sidebar-item .sidebar-item-text.sidebar-link.active,
+.sidebar-item .sidebar-link.active {
+  color: var(--green);
+  font-weight: 600;
+  background: transparent;
+  border-left: 2px solid var(--moss);
+  padding-left: 0.5rem;
+}
+
+.sidebar-item-container .sidebar-item-toggle {
+  color: var(--ink-3);
+}
+
+#TOC {
+  font-family: var(--sans);
+  font-size: 0.83rem;
+  line-height: 1.6;
+  border-left: 1px solid var(--paper-line);
+  padding-left: 1rem;
+}
+
+#TOC .toc-title {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-3);
+  margin-bottom: 0.6rem;
+}
+
+#TOC a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+#TOC a:hover,
+#TOC a.active {
+  color: var(--green);
+}
+
+.quarto-page-breadcrumbs,
+#quarto-margin-sidebar {
+  font-family: var(--sans);
+}
+
+.nav-page {
+  border-top: 1px solid var(--paper-line);
+  margin-top: 3rem;
+  padding-top: 1rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+.nav-page .nav-page-previous,
+.nav-page .nav-page-next {
+  max-width: 48%;
+}
+
+.nav-page .nav-page-text {
+  color: var(--ink-2);
+}
+
+/* 搜索框跟着纸色走 */
+.aa-Form,
+.search-input,
+#quarto-search .aa-Form {
+  background: var(--paper);
+  border-color: var(--paper-line);
+}
+
+.quarto-title-meta {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--ink-3);
+  border-bottom: 1px solid var(--paper-line);
+  padding-bottom: 1rem;
+}
+
+/* 页脚的文字（版权、许可证那一块） */
+#quarto-document-content .callout-note .callout-body {
+  font-size: 0.95rem;
+}
+
+#quarto-document-content ul li {
+  margin-bottom: 0.3rem;
+}
+
+/* == 响应式 =============================================================== */
+
 @media (max-width: 768px) {
   .column-margin {
     margin-left: 0;
     margin-right: 0;
+  }
+
+  body {
+    font-size: 1.03rem;
+    line-height: 1.85;
+  }
+
+  .d-kid {
+    padding-left: 0.9rem;
+  }
+
+  #quarto-document-content h1.title,
+  #title-block-header h1.title {
+    font-size: 1.55rem;
+  }
+
+  #quarto-document-content h2 {
+    font-size: 1.15rem;
+  }
+}
+
+/* == 深色：墨黑作底、宣纸白作字，绿色换成苔绿 ============================= */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1e1e1c;
+    --paper-deep: #262624;
+    --paper-line: #3a3a36;
+    --ink: #f0ece0;
+    --ink-2: #cfcabd;
+    --ink-3: #9a9a90;
+    --green: #a9c7b4;
+    --green-deep: #c6dccd;
+    --moss-ink: #a9c7b4;
+    --ember: #e2694f;
+    color-scheme: dark;
+  }
+
+  #quarto-document-content figure img {
+    background: #f5f2ea;
+  }
+
+  figure img {
+    box-shadow: 0 0 0 1px rgba(245, 242, 234, 0.08);
+  }
+}
+
+/* == 打印：屏幕上的装饰都收起来 =========================================== */
+
+@media print {
+  .d-kid {
+    padding-left: 0;
+  }
+
+  #quarto-document-content h2::before {
+    display: none;
   }
 }

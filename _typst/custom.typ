@@ -2,10 +2,14 @@
 // 《万物皆有数：程序员爸爸的亲子逻辑手稿》
 
 #set text(
-  font: ("Source Han Serif SC", "Noto Serif CJK SC"),
+  font: ("Songti SC", "Heiti SC"),
   size: 11pt,
   lang: "zh"
 )
+
+// 标题用黑体，与正文的霞鹜文楷拉开对比；行内代码用等宽
+#show heading: set text(font: ("PingFang SC", "Heiti SC"))
+#show raw: set text(font: ("Sarasa Mono SC", "Menlo"))
 
 #set heading(numbering: "1.1")
 

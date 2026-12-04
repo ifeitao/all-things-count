@@ -2,6 +2,8 @@ project:
   type: book
   output-dir: _output
 
+lang: zh
+
 jupyter: python3
 
 book:
@@ -9,7 +11,6 @@ book:
   subtitle: "程序员爸爸的亲子逻辑手稿"
   author: "易飞滔"
   date: "2026"
-  language: zh
   
   chapters:
     - index.qmd
@@ -42,12 +43,20 @@ format:
     toc: true
     toc-depth: 3
     number-sections: true
-    code-tools: true
+    code-tools: false
     
   epub:
+    output-file: parent-loop
     toc: true
     number-sections: true
-    
+
+  # PDF 走 typst（本机装了 typst；xelatex 那套要 TinyTeX，没装）
+  typst:
+    output-file: parent-loop
+    toc: true
+    number-sections: true
+    include-in-header: _typst/custom.typ
+
   pdf:
     toc: true
     number-sections: true
@@ -76,6 +85,7 @@ execute:
 
 filters:
   - scripts/excalidraw.lua
+  - scripts/dialogue.lua
 
 # 草稿箱目录不参与构建
 render:
